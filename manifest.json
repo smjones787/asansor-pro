@@ -1,7 +1,8 @@
 {
   "name": "Asango",
   "short_name": "Asango",
-  "start_url": ".",
+  "id": "/",
+  "start_url": "/?app=1",
   "display": "standalone",
   "background_color": "#F4F6FA",
   "theme_color": "#1B4F72",

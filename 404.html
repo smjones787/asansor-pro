@@ -44,6 +44,25 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
+  <!-- İlk kez gelen ziyaretçi bilgilendirme sayfasını görür. Giriş yapmış olan,
+       ana ekrandaki simgeden açan ya da "Uygulamayı aç" diyen doğrudan uygulamaya girer.
+       QR (/a/...) ve rapor (/r/...) bağlantıları hiç etkilenmez. -->
+  <script>
+    (function () {
+      try {
+        var p = location.pathname;
+        if (p !== '/' && p !== '/index.html') return;
+        if (/[?&]app=1/.test(location.search)) { localStorage.setItem('asango_app', '1'); return; }
+        var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+        if (standalone) return;
+        if (localStorage.getItem('asango_app') === '1') return;
+        for (var i = 0; i < localStorage.length; i++) {
+          if ((localStorage.key(i) || '').indexOf('auth-token') >= 0) return;
+        }
+        location.replace('/tanitim/');
+      } catch (e) {}
+    })();
+  </script>
   <title>Asango</title>
   <link rel="manifest" href="manifest.json">
 </head>
