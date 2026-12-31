@@ -76,6 +76,18 @@
     .top nav .btn.ghost { display:none; }
     section { padding:48px 0; }
   }
+  .faq { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 18px; margin-bottom:12px; }
+  .faq h3 { margin:0 0 6px; font-size:17px; }
+  .faq p, .faq li { color:var(--muted); font-size:15px; margin:4px 0; }
+  .faq ol, .faq ul { margin:6px 0 0; padding-left:20px; }
+  .ok { color:var(--ok); font-weight:700; }
+  .no { color:#B91C1C; font-weight:700; }
+  table.cmp { width:100%; border-collapse:collapse; background:#fff; border-radius:16px; overflow:hidden; border:1px solid var(--line); font-size:15px; }
+  table.cmp th, table.cmp td { padding:12px 14px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  table.cmp th { background:#E8F0F6; }
+  .choose { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .choose .card { text-align:center; }
+  @media (max-width:820px) { .choose { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -83,8 +95,10 @@
   <div class="wrap">
     <a class="logo" href="#"><img src="/icons/Icon-192.png" alt="">Asango</a>
     <nav>
+      <a class="btn ghost small" href="#hakkinda">Hakkında</a>
       <a class="btn ghost small" href="#kurulum">Kurulum</a>
-      <a class="btn orange small" href="/?app=1">Giriş yap</a>
+      <a class="btn ghost small" href="#yazici">Yazıcı</a>
+      <a class="btn orange small" href="#giris">Giriş</a>
     </nav>
   </div>
 </header>
@@ -93,31 +107,31 @@
   <div class="wrap">
     <div>
       <h1>Asansör bakım ve arızaları tek yerde.</h1>
-      <p class="lead">Teknisyen sahada telefonundan işini görür, yönetici ofisten her şeyi anlık izler. Bina sakinleri asansördeki QR kodu okutup arıza bildirir.</p>
+      <p class="lead">Teknisyen sahada telefonundan işini görür, yönetici ofisten her şeyi anlık izler. Müşteri kendi panelinden bakım tarihlerini görür, arıza bildirir.</p>
       <div class="cta">
         <a class="btn orange" href="#kurulum">Telefonuma kur</a>
-        <a class="btn ghost" href="/?app=1">Tarayıcıda aç</a>
+        <a class="btn ghost" href="#giris">Web'den giriş</a>
       </div>
       <div class="badges">
         <span class="badge">Android</span><span class="badge">iPhone</span><span class="badge">Bilgisayar</span><span class="badge">İnternet yokken de kayıt</span>
       </div>
-      <div class="down"><a href="#ozellikler">Aşağı kaydırın ↓</a></div>
+      <div class="down"><a href="#hakkinda">Aşağı kaydırın ↓</a></div>
     </div>
     <div class="phone"><img src="img/yonetici.jpg" alt="Yönetici ana ekranı" loading="eager"></div>
   </div>
 </div>
 
-<section id="ozellikler">
+<section id="hakkinda">
   <div class="wrap">
-    <h2>Neler yapabilirsiniz?</h2>
-    <p class="sub">Asansör firmasının günlük işi için gereken her şey.</p>
+    <h2>1. Uygulama hakkında</h2>
+    <p class="sub">Asango, asansör bakım firmasının günlük işini kolaylaştırır: bakım, arıza, saha ekibi, tahsilat ve müşteriyle iletişim.</p>
     <div class="grid3">
-      <div class="card"><div class="ic">🔧</div><h3>Periyodik bakım</h3><p>Aylık bakımlar otomatik planlanır. Kontrol listesi, fotoğraf ve imzayla tamamlanır.</p></div>
-      <div class="card"><div class="ic">🚨</div><h3>Arıza takibi</h3><p>Acil arızalar en üstte. Fotoğraf, kullanılan parça ve müşteri imzası kaydedilir.</p></div>
-      <div class="card"><div class="ic">📍</div><h3>İş dağıtma</h3><p>Yakındaki ya da il, ilçe, mahalleye göre işler teknisyene verilir veya teknisyen kendisi alır.</p></div>
-      <div class="card"><div class="ic">▦</div><h3>QR kod</h3><p>Her asansöre QR etiket. Okutan kişi asansörün durumunu görür ve arıza bildirir.</p></div>
-      <div class="card"><div class="ic">₺</div><h3>Tahsilat ve cari</h3><p>Bakım ücretleri müşterinin hesabına kendiliğinden yazılır. Tahsilat, kasa ve gün sonu raporu.</p></div>
-      <div class="card"><div class="ic">🧾</div><h3>Fiş ve fatura</h3><p>PDF ya da 80 mm termal fiş. WhatsApp ile müşteriye gönderme. e-Fatura altyapısı hazır.</p></div>
+      <div class="card"><div class="ic">🔧</div><h3>Periyodik bakım</h3><p>Aylık bakımlar planlanır, takvimde görünür. Kontrol listesi, fotoğraf ve imzayla tamamlanır.</p></div>
+      <div class="card"><div class="ic">🚨</div><h3>Arıza takibi</h3><p>Acil arızalar en üstte. Fotoğraf, yapılan iş, kullanılan parça ve imza kaydedilir.</p></div>
+      <div class="card"><div class="ic">📍</div><h3>Saha ekibi</h3><p>İşler yakınlığa ya da il, ilçe, mahalleye göre teknisyene verilir. Harita ve rota.</p></div>
+      <div class="card"><div class="ic">▦</div><h3>QR kod</h3><p>Her asansöre QR etiket. Okutan kişi durumu görür, arıza ya da mahsur kalma bildirir.</p></div>
+      <div class="card"><div class="ic">👤</div><h3>Müşteri paneli</h3><p>Müşteri link ve şifreyle girer: bakım ve TSE tarihleri, geçmiş, borç. Arıza bildirir, firma onaylayınca kayda girer.</p></div>
+      <div class="card"><div class="ic">₺</div><h3>Tahsilat ve fiş</h3><p>Ücretler müşterinin hesabına kendiliğinden yazılır. Tahsilat, kasa, gün sonu; PDF ya da 80 mm fiş.</p></div>
     </div>
   </div>
 </section>
@@ -125,19 +139,19 @@
 <section style="padding-top:0">
   <div class="wrap">
     <h2>Herkes kendi ekranını görür</h2>
-    <p class="sub">Yetkiler ayrıdır: teknisyen fiyat ve kasa bilgisini görmez.</p>
+    <p class="sub">Yetkiler ayrıdır: teknisyen fiyat ve kasa bilgisini görmez, yalnız müşterinin toplam borcunu görür.</p>
     <div class="roles">
       <div class="role"><img src="img/yonetici.jpg" alt="Yönetici ekranı" loading="lazy"><h3>Yönetici</h3><p>Açık arızalar, bugünkü bakımlar, gecikenler ve tahsilat tek bakışta.</p></div>
       <div class="role"><img src="img/teknisyen.jpg" alt="Teknisyen ekranı" loading="lazy"><h3>Teknisyen</h3><p>Sadece kendi işleri. En yakın iş üstte, acil olan kırmızı. Tek dokunuşla yol tarifi.</p></div>
-      <div class="role"><img src="img/qr.jpg" alt="QR sayfası" loading="lazy"><h3>Bina sakini / yönetici</h3><p>Uygulama kurmadan, asansördeki QR kodu okutarak durumu görür ve arıza bildirir.</p></div>
+      <div class="role"><img src="img/qr.jpg" alt="QR sayfası" loading="lazy"><h3>Müşteri / bina sakini</h3><p>Uygulama kurmadan: QR kodu okutarak ya da müşteri paneli linkiyle.</p></div>
     </div>
   </div>
 </section>
 
 <section id="kurulum" class="install">
   <div class="wrap">
-    <h2>Kurulum</h2>
-    <p class="sub">Telefonunuza göre adımları izleyin. Giriş bilgilerinizi firmanızın yöneticisi verir.</p>
+    <h2>2. Nasıl kurulur?</h2>
+    <p class="sub">Telefonunuza göre adımları izleyin. Giriş bilgilerinizi firmanızın yöneticisi verir. Müşteriyseniz kurulum gerekmez; size gönderilen linki açmanız yeterli.</p>
     <div class="tabs" role="tablist">
       <button class="tab" data-t="android" type="button">Android <span class="detected" hidden>Sizin telefonunuz</span></button>
       <button class="tab" data-t="iphone" type="button">iPhone <span class="detected" hidden>Sizin telefonunuz</span></button>
@@ -156,32 +170,104 @@
     </div>
 
     <div class="panel" id="p-iphone">
+      <p class="note"><b>iPhone uygulaması App Store için hazırlanıyor.</b> O zamana kadar Asango iPhone’da Safari üzerinden çalışır. Aşağıdaki yol konum sorununu da önler.</p>
       <ol class="steps">
-        <li>Bu sayfayı <b>Safari</b> ile açın (Chrome değil).</li>
+        <li>Bu sayfayı <b>Safari</b> ile açın (Chrome ya da başka tarayıcı değil).</li>
         <li>Aşağıdaki <b>“Uygulamayı aç”</b> düğmesine basın.</li>
         <li>Uygulama açılınca alttaki <b>Paylaş</b> simgesine (yukarı ok olan kare) dokunun.</li>
-        <li>Listeyi kaydırıp <b>“Ana Ekrana Ekle”</b>yi seçin, sağ üstten <b>Ekle</b>’ye basın.</li>
-        <li>Artık ana ekrandaki <b>Asango</b> simgesinden açın ve giriş yapın.</li>
+        <li>Listeyi kaydırıp <b>“Ana Ekrana Ekle”</b>yi seçin.</li>
+        <li>Açılan ekranda <b>“Web Uygulaması Olarak Aç”</b> düğmesi varsa <b>KAPALI</b> yapın, sonra sağ üstten <b>Ekle</b>’ye basın. (Kapalı olunca uygulama Safari içinde açılır ve konum düzgün çalışır.)</li>
+        <li>Ana ekrandaki <b>Asango</b> simgesinden açın ve giriş yapın. Konum izni sorulunca <b>“Uygulamayı Kullanırken İzin Ver”</b> deyin.</li>
       </ol>
       <p><a class="btn navy" href="/?app=1">Uygulamayı aç</a></p>
-      <p class="note">iPhone’da konum her zaman alınamayabilir. Alınamazsa haritada parmağınızı basılı tutup “Konumum burası” diyebilirsiniz.</p>
     </div>
 
     <div class="panel" id="p-pc">
       <ol class="steps">
         <li><b>Chrome</b> veya <b>Edge</b> ile <b>asangoapp.com</b> adresine girin.</li>
-        <li><b>“Uygulamayı aç”</b> düğmesine basıp giriş yapın.</li>
+        <li><b>“Web'den giriş”</b> düğmesine basıp giriş yapın.</li>
         <li>İsterseniz adres çubuğunun sağındaki <b>Yükle</b> simgesiyle masaüstüne kısayol ekleyin.</li>
       </ol>
       <p><a class="btn navy" href="/?app=1">Uygulamayı aç</a></p>
     </div>
+
+    <h2 style="margin-top:44px">iPhone’da sık yaşanan sorunlar</h2>
+    <p class="sub">Bunlar iPhone’un web uygulamalarına koyduğu sınırlardan gelir; çözümleri aşağıda.</p>
+    <div class="faq">
+      <h3>“Konum alınamadı” / “User denied Geolocation” diyor</h3>
+      <p>Ana ekrana eklenmiş web uygulaması, daha önce verilmiş bir “İzin Verme” cevabını kendi içinde saklayabiliyor; ayarları düzeltmek yetmeyebiliyor.</p>
+      <ol>
+        <li>Ana ekrandaki Asango simgesine basılı tutup <b>Uygulamayı Sil</b> deyin (verileriniz silinmez, hepsi sunucuda).</li>
+        <li><b>Ayarlar → Gizlilik ve Güvenlik → Konum Servisleri</b> açık olsun; aynı listede <b>Safari Web Siteleri → “Uygulamayı Kullanırken”</b> seçili olsun.</li>
+        <li>Yukarıdaki adımlarla yeniden ekleyin; <b>“Web Uygulaması Olarak Aç” KAPALI</b> olsun.</li>
+        <li>Yine olmazsa haritada parmağınızı basılı tutup <b>“Konumum burası”</b> deyin.</li>
+      </ol>
+    </div>
+    <div class="faq">
+      <h3>Uygulama eski haliyle açılıyor, yenilik görünmüyor</h3>
+      <p>Uygulamayı tamamen kapatıp açın (alttan yukarı kaydırıp kartı yukarı atın). Olmazsa Safari’de sayfayı aşağı çekip yenileyin.</p>
+    </div>
+    <div class="faq">
+      <h3>“Paylaş” menüsünde “Ana Ekrana Ekle” yok</h3>
+      <p>Sayfa Safari dışında (Chrome, Instagram, WhatsApp içi tarayıcı) açılmıştır. Sağ alttaki <b>pusula</b> ya da “Safari’de aç” seçeneğiyle Safari’ye geçin.</p>
+    </div>
+    <div class="faq">
+      <h3>PDF / fiş açılmıyor</h3>
+      <p>Belge hazırlanınca çıkan <b>“Belge hazır → Aç”</b> penceresinde <b>Aç</b>’a dokunun. Açılan sayfada <b>Paylaş</b> ile WhatsApp’a gönderebilir ya da yazdırabilirsiniz.</p>
+    </div>
+    <div class="faq">
+      <h3>Bluetooth yazıcıyı bulamıyor</h3>
+      <p>iPhone’da Safari Bluetooth’a erişemez; bu Apple’ın kuralıdır. Aşağıdaki <a href="#yazici">Termal yazıcı</a> bölümüne bakın.</p>
+    </div>
+  </div>
+</section>
+
+<section id="yazici">
+  <div class="wrap">
+    <h2>3. Termal yazıcı (80 mm fiş)</h2>
+    <p class="sub">Bakım, arıza ve tahsilat fişleri 80 mm termal yazıcıdan basılabilir. Neyin nerede çalıştığı telefona ve yazıcının Bluetooth türüne bağlıdır.</p>
+    <table class="cmp">
+      <tr><th>Cihaz</th><th>Ne olur?</th></tr>
+      <tr><td><b>Android uygulaması</b></td><td><span class="ok">Doğrudan basar.</span> Yazıcıyı önce telefonun <b>Ayarlar → Bluetooth</b> bölümünden eşleştirin (şifre genelde 0000 ya da 1234). İlk fişte yazıcıyı listeden seçin; sonra hatırlanır.</td></tr>
+      <tr><td><b>iPhone (Safari / ana ekran)</b></td><td><span class="no">Doğrudan basamaz.</span> Fiş PDF olarak açılır; <b>Paylaş</b> ile WhatsApp’a gönderilir ya da AirPrint destekli yazıcıdan basılır.</td></tr>
+      <tr><td><b>iPhone App Store uygulaması</b> (hazırlanıyor)</td><td>Yalnız <b>BLE (Bluetooth Low Energy)</b> destekli yazıcılara basabilecek. Eski tip (Bluetooth Classic) yazıcılar iPhone’da hiçbir uygulamayla çalışmaz.</td></tr>
+      <tr><td><b>Bilgisayar</b></td><td>Fiş PDF olarak açılır; bilgisayara bağlı yazıcıdan basılır.</td></tr>
+    </table>
+    <div class="faq" style="margin-top:16px">
+      <h3>Yazıcı alacaksanız</h3>
+      <ul>
+        <li>Hem Android hem iPhone’da kullanılacaksa kutusunda <b>“BLE”</b> ya da <b>“Bluetooth 4.0 / Low Energy”</b> ve <b>“iOS”</b> yazan, 80 mm (576 nokta) ESC/POS yazıcı seçin.</li>
+        <li>Yalnız Android kullanılacaksa sıradan Bluetooth termal yazıcılar yeterlidir.</li>
+      </ul>
+    </div>
+    <div class="faq">
+      <h3>Android’de basmıyorsa</h3>
+      <ol>
+        <li>Yazıcı açık ve kâğıdı takılı mı, şarjı var mı?</li>
+        <li>Telefonun Bluetooth ayarlarında yazıcı <b>eşleşmiş</b> görünüyor mu?</li>
+        <li>Uygulama Bluetooth / “Yakındaki cihazlar” iznini istediğinde <b>İzin ver</b> deyin.</li>
+        <li>Boş kâğıt çıkıyorsa yazıcıyı kapatıp açın ve tekrar deneyin; bağlanamazsa uygulama yazdırma penceresini açar.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="giris" class="install">
+  <div class="wrap">
+    <h2>Giriş</h2>
+    <p class="sub">Nasıl devam etmek istediğinizi seçin.</p>
+    <div class="choose">
+      <div class="card"><div class="ic">🌐</div><h3>Web'den giriş</h3><p>Kurulum yapmadan tarayıcıda açın. Personel e-posta ve şifreyle girer.</p><p style="margin-top:14px"><a class="btn navy" href="/?app=1">Web'den giriş yap</a></p></div>
+      <div class="card"><div class="ic">📱</div><h3>Telefona kur</h3><p>Android uygulaması ya da iPhone ana ekran kısayolu. Sahada daha hızlıdır.</p><p style="margin-top:14px"><a class="btn orange" href="#kurulum">Kurulum adımları</a></p></div>
+    </div>
+    <p class="note" style="margin-top:16px">Müşteriyseniz: firmanızın gönderdiği <b>müşteri paneli linkine</b> dokunun ve size verilen 6 haneli şifreyi yazın. Hesap açmanız gerekmez.</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <span>© 2026 Asango · Asansör bakım ve servis uygulaması</span>
-    <span><a href="/?app=1">Giriş yap</a> · <a href="#kurulum">Kurulum</a></span>
+    <span><a href="/?app=1">Web'den giriş</a> · <a href="#kurulum">Kurulum</a> · <a href="/gizlilik/">Gizlilik</a> · <a href="/destek/">Destek</a></span>
   </div>
 </footer>
 
