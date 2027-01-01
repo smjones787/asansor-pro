@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 440" font-family="Onest, Segoe UI, sans-serif" font-weight="700" text-anchor="middle">
+    <defs>
+      <pattern id="aw" width="40" height="50" patternUnits="userSpaceOnUse"><path fill="#fff" d="M0 0h40v50H0z"/><path fill="#d93a26" d="M0 0h20v50H0z"/></pattern>
+      <pattern id="ap" width="36" height="40" patternUnits="userSpaceOnUse"><path fill="#fff" d="M0 0h36v40H0z"/><path fill="#e88a8a" d="M0 0h18v40H0z"/></pattern>
+      <linearGradient id="gl" x2="1" y2="1"><stop stop-color="#e3f3f5"/><stop offset="1" stop-color="#9fcbd3"/></linearGradient>
+      <clipPath id="sh"><path d="M186 84h66v304h-66z"/></clipPath>
+      <g id="win"><path fill="#0c2f47" d="M0 0h42v54H0z"/><path fill="url(#gl)" d="M4 4h34v46H4z"/><path fill="#fff" opacity=".5" d="M4 34 30 4h8L4 44z"/><path fill="#d8e3e8" d="M-4 54h50v6H-4z"/></g>
+    </defs>
+    <!-- uzak şehir -->
+    <circle cx="1060" cy="84" r="52" fill="#fff0bd"/>
+    <path fill="#f5b21f" d="M0 250h60v-70h70v40h150V120h60v90h90v-60h80v70h90V110h20V84h8v26h20v100h80v-70h100v60h80v-90h70v70h90v-40h80v60h92v200H0z"/>
+    <!-- apartman -->
+    <g>
+      <path fill="#1b5579" d="M30 56h240v344H30z"/><path fill="#12405e" d="M250 56h20v344h-20z"/><path fill="#0c2f47" d="M22 44h256v14H22z"/>
+      <path fill="#0c2f47" d="M190 18h58v26h-58z"/>
+      <use href="#win" x="52" y="88"/><use href="#win" x="118" y="88"/><use href="#win" x="52" y="180"/><use href="#win" x="118" y="180"/><use href="#win" x="52" y="272"/><use href="#win" x="118" y="272"/>
+      <path fill="#0a2536" d="M182 80h74v312h-74z"/><path fill="#21465c" d="M186 84h66v304h-66z"/>
+      <path stroke="#3c667e" stroke-width="2" d="M186 182h66M186 276h66"/>
+      <g clip-path="url(#sh)"><g>
+        <path stroke="#c9d8e2" stroke-width="2" d="M212 20v280M226 20v280"/>
+        <path fill="#ffe9a8" d="M192 298h54v84h-54z"/><path fill="#c9d8e2" d="M188 294h62v8h-62zM188 380h62v8h-62z"/>
+        <circle cx="212" cy="326" r="9" fill="#7a4a2b"/><path fill="#d93a26" d="M200 380v-32q0-12 12-12t12 12v32z"/><path fill="#137a43" d="M228 356h14v24h-14z"/><path fill="none" stroke="#0c2f47" stroke-width="2" d="M231 356q4-10 8 0"/>
+      </g></g>
+      <path class="sign" fill="#0c2f47" d="M44 348h124v34H44z"/><text x="106" y="371" font-size="17" fill="#fff">Asansör</text>
+    </g>
+    <!-- berber -->
+    <g>
+      <path fill="#f7efe2" d="M286 184h196v216H286z"/><path fill="#ddd0bb" d="M466 184h16v216h-16z"/><path fill="#8a3b26" d="M278 172h212v14H278z"/>
+      <path class="sign" fill="#14222d" d="M298 198h172v42H298z"/><text x="384" y="227" font-size="24" fill="#fff">Berber</text>
+      <path fill="#14222d" d="M298 254h110v114H298z"/><path fill="url(#gl)" d="M303 259h100v104H303z"/>
+      <path fill="#14222d" d="M336 296h34v34h-34z"/><path fill="#d93a26" d="M330 322h48v14h-48zM336 292h34v36h-34z"/><path fill="#52616d" d="M350 336h8v20h-8zM336 356h36v6h-36z"/><path fill="#14222d" d="M342 282h22v12h-22z"/>
+      <path fill="#fff" opacity=".45" d="M303 330 372 259h18l-87 90z"/>
+      <path fill="#8a3b26" d="M418 254h42v146h-42z"/><path fill="url(#gl)" d="M424 262h30v72h-30z"/><circle cx="452" cy="350" r="3" fill="#ffc83d"/>
+      <g><path fill="#fff" d="M274 264h16v74h-16z"/><path fill="#d93a26" d="m274 284 16-12v12l-16 12zM274 320l16-12v12l-16 12z"/><path fill="#1b5579" d="m274 302 16-12v10l-16 12zM274 338l16-12v10l-3 2z"/><path fill="#c9d8e2" d="M271 256h22v9h-22zM271 337h22v9h-22z"/></g>
+    </g>
+    <!-- güzellik -->
+    <g>
+      <path fill="#f3b6b0" d="M502 118h228v282H502z"/><path fill="#dd948d" d="M712 118h18v282h-18z"/><path fill="#fff" d="M494 106h244v14H494z"/>
+      <path fill="#fff" d="M526 186v-30q0-20 20-20t20 20v30zM590 186v-30q0-20 20-20t20 20v30zM654 186v-30q0-20 20-20t20 20v30z"/><path fill="url(#gl)" d="M531 184v-27q0-16 15-16t15 16v27zM595 184v-27q0-16 15-16t15 16v27zM659 184v-27q0-16 15-16t15 16v27z"/>
+      <path class="sign" fill="#8d2f45" d="M514 198h200v38H514z"/><text x="614" y="224" font-size="20" fill="#fff">Güzellik Merkezi</text>
+      <path fill="#fff" d="M516 272h128v100H516z"/><path fill="url(#gl)" d="M521 272h118v95H521z"/>
+      <ellipse cx="558" cy="316" rx="20" ry="25" fill="#fff" stroke="#8d2f45" stroke-width="4"/><path fill="#8d2f45" d="M530 348h58v7h-58z"/><path fill="#d93a26" d="M604 330h12v18h-12zM606 322h8v8h-8z"/><path fill="#ffc83d" d="M620 336h10v12h-10z"/><path fill="#8d2f45" d="M600 348h34v4h-34z"/>
+      <path fill="url(#ap)" d="M508 242h142v30q-9 8-18 0-9 8-18 0-9 8-18 0-9 8-18 0-9 8-18 0-9 8-18 0-9 8-17 0-9 8-17 0z"/>
+      <path fill="#8d2f45" d="M660 254h44v146h-44z"/><path fill="url(#gl)" d="M666 262h32v86h-32z"/>
+    </g>
+    <!-- market -->
+    <g>
+      <path fill="#fff" d="M750 190h236v210H750z"/><path fill="#d5dee2" d="M968 190h18v210h-18z"/><path fill="#137a43" d="M742 178h252v14H742z"/>
+      <path class="sign" fill="#137a43" d="M762 198h200v38H762z"/><text x="862" y="226" font-size="24" fill="#fff">Market</text>
+      <path fill="#14222d" d="M764 280h132v60H764z"/><path fill="url(#gl)" d="M768 280h124v60H768z"/>
+      <path fill="#52616d" d="M768 312h124v4H768z"/><path fill="#d93a26" d="M774 294h10v18h-10zM800 298h12v14h-12zM842 292h9v20h-9z"/><path fill="#1b5579" d="M787 290h9v22h-9zM854 298h14v14h-14z"/><path fill="#f39c12" d="M816 294h10v18h-10zM829 300h10v12h-10zM872 290h10v22h-10z"/>
+      <path fill="url(#aw)" d="M756 242h210v36q-10 9-20 0-10 9-20 0-10 9-20 0-10 9-20 0-10 9-20 0-10 9-20 0-10 9-20 0-10 9-20 0-10 9-20 0-10 9-20 0-5 5-10 0z"/>
+      <path fill="#14222d" d="M906 286h52v114h-52z"/><path fill="url(#gl)" d="M911 291h42v104h-42z"/>
+      <g fill="#d93a26"><circle cx="776" cy="352" r="8"/><circle cx="792" cy="350" r="8"/><circle cx="808" cy="352" r="8"/></g><g fill="#f39c12"><circle cx="836" cy="352" r="8"/><circle cx="852" cy="350" r="8"/><circle cx="868" cy="352" r="8"/></g>
+      <path fill="#b07a3f" d="M764 356h56v22h-56zM824 356h56v22h-56z"/><path fill="#8b5c2b" d="M764 366h56v3h-56zM824 366h56v3h-56zM770 378h6v22h-6zM808 378h6v22h-6zM830 378h6v22h-6zM868 378h6v22h-6z"/>
+    </g>
+    <!-- depo -->
+    <g>
+      <path fill="#d98e32" d="M1004 158h206v242h-206z"/><path fill="#b8721f" d="M1192 158h18v242h-18z"/><path fill="#8b5c2b" d="m996 160 111-46 111 46z"/>
+      <path class="sign" fill="#14222d" d="M1040 176h130v38h-130z"/><text x="1105" y="203" font-size="22" fill="#fff">Depo</text>
+      <path fill="#3b2a17" d="M1022 230h158v170h-158z"/><path fill="#c9d8e2" d="M1022 230h158v52h-158z"/><path stroke="#8ea3af" stroke-width="2" d="M1022 240h158M1022 250h158M1022 260h158M1022 270h158"/><path fill="#52616d" d="M1022 280h158v6h-158z"/>
+      <path fill="#e7b877" d="M1034 356h46v44h-46zM1084 348h52v52h-52zM1042 316h40v40h-40z"/><path fill="#c99350" d="M1124 348h12v52h-12z"/><path fill="#fff3da" d="M1052 356h9v44h-9zM1105 348h10v52h-10zM1058 316h8v40h-8z"/>
+      <path fill="none" stroke="#d93a26" stroke-width="5" d="M1174 312v76h-28"/><circle cx="1168" cy="392" r="8" fill="#14222d"/>
+    </g>
+    <!-- kaldırım -->
+    <path fill="#e9e2d2" d="M0 400h1240v12H0z"/><path fill="#33414b" d="M0 412h1240v28H0z"/><path stroke="#ffc83d" stroke-width="3" stroke-dasharray="34 26" d="M0 427h1240"/>
+  </svg>
